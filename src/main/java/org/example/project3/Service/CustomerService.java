@@ -61,7 +61,7 @@ public class CustomerService {
         user.setPassword(bCryptPasswordEncoder.encode(userCustomerDTO.getPassword()));
         user.setName(userCustomerDTO.getName());
         user.setEmail(userCustomerDTO.getEmail());
-        user.setRole("EMPLOYEE");
+        user.setRole("CUSTOMER");
 
 
         oldCustomer.setPhoneNumber(userCustomerDTO.getPhoneNumber());
